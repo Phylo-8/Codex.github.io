@@ -1,0 +1,28 @@
+.cnt-head
+{
+	margin-top:-10%;
+}
+
+.info
+{
+	height:250px;
+}
+
+.bgk
+{
+	background-image:url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStdCEMXI5a1EX273-zdssIZxSStHhh95N3NrcKAmESmg&s=10");
+	background-repeat:no-repeat;
+	background-size:cover;
+	height:100%;
+	width:100%;
+}
+
+.bg1
+{
+	background-color:lightgre;
+}
+
+.black
+{
+	background-color:black;
+}

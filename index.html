@@ -1,0 +1,305 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+	<link rel="stylesheet" href="style.css">
+	<link rel="icon" href="https://i1.sndcdn.com/avatars-000284081207-0q13yf-t240x240.jpg">
+	<title>CODEX</title>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css" integrity="sha512-kJlvECunwXftkPwyvHbclArO8wszgBGisiLeuDFwNM8ws+wKIw0sv1os3ClWZOcrEB2eRXULYUsm8OVRGJKwGA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+	</head>
+  <body class="black text-white">
+	<!-- Include this script tag or install `@tailwindplus/elements` via npm: -->
+<!-- <script src="https://cdn.jsdelivr.net/npm/@tailwindplus/elements@1" type="module"></script> -->
+<div class="bgk h-190 ">
+  <header class="absolute inset-x-0 top-0 z-50">
+    <nav aria-label="Global" class="flex items-center justify-between p-6 lg:px-8 ">
+      <div class="flex lg:flex-1 ">
+        <a href="#" class="-m-1.5 p-1.5">
+          <span class="sr-only">Your Company</span>
+          <div class="font-bold text-white">Codex</div>
+        </a>
+      </div>
+      <div class="flex lg:hidden">
+        <button type="button" command="show-modal" commandfor="mobile-menu" class="-m-2.5 inline-flex items-center justify-center rounded-md p-2.5 text-gray-200">
+          <span class="sr-only">Open main menu</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" data-slot="icon" aria-hidden="true" class="size-6">
+            <path d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+      </div>
+      <div class="hidden lg:flex lg:gap-x-12 ">
+        <a href="#" class="text-sm/6 font-semibold text-white">Home</a>
+        <a href="#" class="text-sm/6 font-semibold text-white">About Us</a>
+        <a href="#" class="text-sm/6 font-semibold text-white">Contact Us</a>
+        <a href="#" class="text-sm/6 font-semibold text-white">Docs</a>
+      </div>
+      <div class="hidden lg:flex lg:flex-1 lg:justify-end">
+        <a href="#" class="text-sm/6 font-semibold text-white">Log in <span aria-hidden="true">&rarr;</span></a>
+      </div>
+    </nav>
+    <el-dialog>
+      <dialog id="mobile-menu" class="backdrop:bg-transparent lg:hidden">
+        <div tabindex="0" class="fixed inset-0 focus:outline-none">
+          <el-dialog-panel class="fixed inset-y-0 right-0 z-50 w-full overflow-y-auto bg-gray-900 p-6 sm:max-w-sm sm:ring-1 sm:ring-gray-100/10">
+            <div class="flex items-center justify-between">
+              <a href="#" class="-m-1.5 p-1.5">
+                <span class="sr-only">Your Company</span>
+                <img src="https://tailwindcss.com/plus-assets/img/logos/mark.svg?color=indigo&shade=500" alt="" class="h-8 w-auto" />
+              </a>
+              <button type="button" command="close" commandfor="mobile-menu" class="-m-2.5 rounded-md p-2.5 text-gray-200">
+                <span class="sr-only">Close menu</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" data-slot="icon" aria-hidden="true" class="size-6">
+                  <path d="M6 18 18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+            </div>
+            <div class="mt-6 flow-root">
+              <div class="-my-6 divide-y divide-white/10">
+                <div class="space-y-2 py-6">
+                  <a href="#" class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-white hover:bg-white/5">Product</a>
+                  <a href="#" class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-white hover:bg-white/5">Features</a>
+                  <a href="#" class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-white hover:bg-white/5">Marketplace</a>
+                  <a href="#" class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-white hover:bg-white/5">Company</a>
+                </div>
+                <div class="py-6">
+                  <a href="#" class="-mx-3 block rounded-lg px-3 py-2.5 text-base/7 font-semibold text-white hover:bg-white/5">Log in</a>
+                </div>
+              </div>
+            </div>
+          </el-dialog-panel>
+        </div>
+      </dialog>
+    </el-dialog>
+  </header>
+  <div class="relative isolate px-6 pt-14 lg:px-8 cnt-head ">
+    <div aria-hidden="true" class="absolute inset-x-0 -top-40 -z-10 transform-gpu overflow-hidden blur-3xl sm:-top-80">
+      <div style="clip-path: polygon(74.1% 44.1%, 100% 61.6%, 97.5% 26.9%, 85.5% 0.1%, 80.7% 2%, 72.5% 32.5%, 60.2% 62.4%, 52.4% 68.1%, 47.5% 58.3%, 45.2% 34.5%, 27.5% 76.7%, 0.1% 64.9%, 17.9% 100%, 27.6% 76.8%, 76.1% 97.7%, 74.1% 44.1%)" class="relative left-[calc(50%-11rem)] aspect-1155/678 w-144.5 -translate-x-1/2 rotate-30 bg-linear-to-tr from-[#ff80b5] to-[#9089fc] opacity-30 sm:left-[calc(50%-30rem)] sm:w-288.75"></div>
+    </div>
+    <div class="mx-auto max-w-2xl py-32 sm:py-48 lg:py-56">
+      <div class="text-center">
+        <h1 class="text-5xl font-semibold tracking-tight text-balance text-white sm:text-7xl">Master the Power Of Creating Websites</h1>
+        <p class="mt-8 text-lg font-medium text-pretty text-gray-400 sm:text-xl/8">Our WebDevelopment Course is your gateway to becoming a proficient developer. Learn to build dynamic and interactive web applications using one of the most popular JavaScript libraries in the industry.</p>
+        <div class="mt-10 flex items-center justify-center gap-x-6">
+          <a href="#" class="rounded-md bg-indigo-500 px-3.5 py-2.5 text-sm font-semibold  shadow-xs hover:bg-indigo-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500 bg-white text-black">Enroll Today</a>
+          <a href="#" class="text-sm/6 font-semibold text-white">Learn more <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </div>
+    <div aria-hidden="true" class="absolute inset-x-0 top-[calc(100%-13rem)] -z-10 transform-gpu overflow-hidden blur-3xl sm:top-[calc(100%-30rem)]">
+      <div style="clip-path: polygon(74.1% 44.1%, 100% 61.6%, 97.5% 26.9%, 85.5% 0.1%, 80.7% 2%, 72.5% 32.5%, 60.2% 62.4%, 52.4% 68.1%, 47.5% 58.3%, 45.2% 34.5%, 27.5% 76.7%, 0.1% 64.9%, 17.9% 100%, 27.6% 76.8%, 76.1% 97.7%, 74.1% 44.1%)" class="relative left-[calc(50%+3rem)] aspect-1155/678 w-144.5 -translate-x-1/2 bg-linear-to-tr from-[#ff80b5] to-[#9089fc] opacity-30 sm:left-[calc(50%+36rem)] sm:w-288.75"></div>
+    </div>
+  </div>
+</div>
+
+    <div class="flex gap-7 p-5 m-5 bg-blue-500bg-cyan-500 info">
+		<div class="w-100">
+			<div class="text-2xl font-bold">Multipurpose website development</div>
+			<br>
+			<div class="text-2xs">H-Code is a perfect choice for your blog and portfolio. It’s powerful enough to create eCommerce and corporate websites as well.</div>
+		</div>
+		<div class="w-100">
+			<div class="text-2xl font-bold">No Coding Knowledge is required</div>
+			<br>
+			<div class="text-2xs">The theme is easy for beginners and requires no pogramming skills to create a website – multiple options and elements will do that for you.</div>
+		</div>
+		<div class="w-100">
+			<div class="text-2xl font-bold">Drag & drop WPBakery Page Builder included</div>
+			<br>
+			<div class="text-2xs">Powerful and convenient page builder is included in the theme. Use all the advantages of frontend and backend editors and multiple options.</div>
+		</div>
+		<div class="w-100">
+			<div class="text-2xl font-bold">Awesome Demo Content & Import</div>
+			<br>
+			<div class="text-2xs">One click demo import is Very easy to import all demo content of posts, pages, widgets, sidebars, theme settings and much more!</div>
+		</div>
+	</div>
+	<div class="w-auto h-280  p-5">
+	<div class="text-5xl font-bold text-center">Core Features</div>
+	<br><br>
+		<div class=" flex gap-7 justify-center">
+			<div class="w-140  flex gap-5">
+				<img src="https://hcode.themezaa.com/wp-content/uploads/2015/11/fully-responsive-1.jpg.webp">
+				<div class="">
+					<div class="font-bold text-lg mt-5">Fully responsive</div>
+					
+					<div class="text-sm mt-3">H-Code is 100% responsive to make your website look beautiful in all devices and resolutions.</div>
+				</div>
+			</div>
+			<div class="w-140  flex gap-5">
+				<img src="https://hcode.themezaa.com/wp-content/uploads/2015/11/retina-ready-1.jpg.webp">
+				<div class="">
+					<div class="font-bold text-lg mt-5">Retina Ready</div>
+					
+					<div class="text-sm mt-3">H-Code is 100% responsive to make your website look beautiful in all devices and resolutions.</div>
+				</div>
+			</div>
+		</div>
+		<br><br>
+		<div class=" flex gap-7 justify-center">
+			<div class="w-140  flex gap-5">
+				<img class="h-38" src="https://hcode.themezaa.com/wp-content/uploads/2015/11/powerful-admin-panel-1.jpg.webp">
+				<div class="">
+					<div class="font-bold text-lg mt-5">Powerfull Admin Panel</div>
+					
+					<div class="text-sm mt-3">H-Code is 100% responsive to make your website look beautiful in all devices and resolutions.</div>
+				</div>
+			</div>
+			<div class="w-140  flex gap-5">
+				<img class="h-42" src="https://hcode.themezaa.com/wp-content/uploads/2019/11/wpbakery-page-builder-1-new.jpg.webp">
+				<div class="">
+					<div class="font-bold text-lg mt-5">WPBakery Page Builder</div>
+					
+					<div class="text-sm mt-3">H-Code is 100% responsive to make your website look beautiful in all devices and resolutions.</div>
+				</div>
+			</div>
+		</div>
+		<br><br>
+		<div class=" flex gap-7 justify-center">
+			<div class="w-140  flex gap-5">
+				<img class="" src="https://hcode.themezaa.com/wp-content/uploads/2015/11/quick-install-and-setup-1.jpg.webp">
+				<div class="">
+					<div class="font-bold text-lg mt-5">Qick Install & Setup</div>
+					
+					<div class="text-sm mt-3">H-Code is 100% responsive to make your website look beautiful in all devices and resolutions.</div>
+				</div>
+			</div>
+			<div class="w-140  flex gap-5">
+				<img class="" src="https://hcode.themezaa.com/wp-content/uploads/2015/11/one-click-demo-installation-1.jpg.webp">
+				<div class="">
+					<div class="font-bold text-lg mt-5">OneClick Demo Installation</div>
+					
+					<div class="text-sm mt-3">H-Code is 100% responsive to make your website look beautiful in all devices and resolutions.</div>
+				</div>
+			</div>
+		</div>
+		
+			<br><br>
+			
+		<div class=" flex gap-7 justify-center">
+			<div class="w-140  flex gap-5">
+				<img src="https://hcode.themezaa.com/wp-content/uploads/2015/11/various-header-options-1.jpg.webp">
+				<div class="">
+					<div class="font-bold text-lg mt-5">Various Header Options</div>
+					
+					<div class="text-sm mt-3">H-Code is 100% responsive to make your website look beautiful in all devices and resolutions.</div>
+				</div>
+			</div>
+			<div class="w-140  flex gap-5">
+				<img src="https://hcode.themezaa.com/wp-content/uploads/2015/11/unlimited-color-options-1.jpg.webp">
+				<div class="">
+					<div class="font-bold text-lg mt-5">Unlimited Color Options</div>
+					
+					<div class="text-sm mt-3">H-Code is 100% responsive to make your website look beautiful in all devices and resolutions.</div>
+				</div>
+			</div>
+		</div>
+		
+		<br><br>
+		<div class=" flex gap-7 justify-center">
+			<div class="w-140  flex gap-5">
+				<img class="" src="https://hcode.themezaa.com/wp-content/uploads/2015/11/contact-form-1.jpg.webp">
+				<div class="">
+					<div class="font-bold text-lg mt-5">Contact Form</div>
+					
+					<div class="text-sm mt-3">H-Code is 100% responsive to make your website look beautiful in all devices and resolutions.</div>
+				</div>
+			</div>
+			<div class="w-140  flex gap-5">
+				<img class="" src="https://hcode.themezaa.com/wp-content/uploads/2015/11/various-blog-layouts-1.jpg.webp">
+				<div class="">
+					<div class="font-bold text-lg mt-5">Various Blog Layouts</div>
+					
+					<div class="text-sm mt-3">H-Code is 100% responsive to make your website look beautiful in all devices and resolutions.</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<br><br>
+	<div class=" p-5">
+		<div class="font-bold text-5xl text-center">Explore Course Cathlog</div>
+			<br><br><br>
+		<div class="flex gap-7 justify-center p-5 bg1">
+			<div class="w-100">
+				<div class="font-bold text-3xl text-green-500">Python</div>
+				<div class="font-bold text-2xl mt-2">Learn Python </div>
+				<div>Learn the fundamentels for Python Programming from the group up  by practical foundational concepts</div>
+				<div class="flex gap-2 mt-7">
+					<div class="font-bold ">Beginner</div>
+					<div class="">/ 5 hour</div>
+				</div>
+			</div>
+			<div class="w-100">
+				<div class="font-bold text-3xl text-red-300">Computer Basic</div>
+				<div class="font-bold  text-2xl mt-2">Learn Computer Basic </div>
+				<div>Build a foundation in computer, internet, and tooling basics for web development making you look more proffesional in IT sector</div>
+				<div class="flex gap-2 mt-7">
+					<div class="font-bold ">Beginner</div>
+					<div class="">/ 2 hour</div>
+				</div>
+			</div>
+			
+			<div class="w-100">
+				<div class="font-bold text-3xl text-pink-300">HTML</div>
+				<div class="font-bold text-2xl mt-2">Learn Basic HTML</div>
+				<div>Learn how to build simple webpages using HTML tags to add text, image, videos , link and create static webpages</div>
+				<div class="flex gap-2 mt-7">
+					<div class="font-bold ">Beginner</div>
+					<div class="">/ 3 hour</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<br><br>
+	<div class=" p-5">
+		<div class="font-bold text-5xl text-center">Choose a plan to get started</div>
+			<br><br><br>
+		<div class="flex gap-7 justify-center p-5 bg1">
+			<div class="w-100">
+				<div class="font-bold text-2xl">Plus</div>
+				<div>Includes Codex usage for focused coding sessions each week.</div>
+				<div class="flex gap-2 mt-7">
+					<div class="font-bold text-3xl">₹1,999</div>
+					<div class="mt-3">/ month</div>
+				</div>
+				
+				<div class="rounded-full bg-white font-bold text-black w-90 p-2 text-center mt-2">Get Plus ></div>
+			</div>
+			<div class="w-100">
+				<div class="font-bold text-2xl">Pro</div>
+				<div>Higher usage limits to power  full workdays across multiple projects.</div>
+				<div class="flex gap-2 mt-7">
+					<div class="font-bold text-3xl">₹10,699</div>
+					<div class="mt-3">/ month</div>
+				</div>
+				
+				<div class="rounded-full bg-white font-bold text-black w-90 p-2 text-center mt-2">Get Pro ></div>
+			</div>
+			<div class="w-100">
+				<div class="font-bold text-2xl">Business</div>
+				<div>Secure, shared workspace with admin controls & flexible pricing</div>
+				<div class="flex gap-2 mt-7">
+					<div class="font-bold text-3xl">₹1,800</div>
+					<div class="mt-3">/ user</div>
+					<div class="mt-3">/ month</div>
+				</div>
+				
+				<div class="rounded-full bg-white font-bold text-black w-90 p-2 text-center mt-2">Get Business ></div>
+			</div>
+		</div>
+	</div>
+	<br><br>
+	<hr class="m-2">
+	<div class="flex  p-5 gap-5 mrg">
+	<div class="font-bold border-solid border-1 rounded-full p-1 h-9 w-30 text-center">Contact us</div>
+		<div class="mt-1">
+		<i class="ri-facebook-fill text-xl" ></i>
+		<i class="ri-linkedin-fill text-xl ms-4"></i>
+		<i class="ri-twitter-x-fill text-xl ms-4"></i>
+		</div>
+		<div class="font-bold mt-1 ms-190"> Call +91 1234567890</div>
+	</div>
+	
+	</body>
+</html>
